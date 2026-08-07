@@ -64,17 +64,18 @@ General-purpose frameworks for building autonomous AI agents.
 
 Platforms designed for orchestrating multiple AI agents working together.
 
-- **[CrewAI](https://github.com/crewAIInc/crewAI)** - Production-ready multi-agent orchestration platform where agents collaborate through role-based task delegation.
-- **[AutoGen](https://github.com/microsoft/autogen)** - Microsoft's multi-agent conversation framework enabling complex inter-agent communication patterns.
-- **[ChatDev](https://github.com/OpenBMB/ChatDev)** - Virtual software company powered by multiple intelligent agents filling different roles like CEO, CTO, programmer, and tester.
-- **[AgentVerse](https://github.com/OpenBMB/AgentVerse)** - Platform for simulating and deploying multiple AI agents in collaborative or competitive environments.
-- **[OpenHands](https://github.com/All-Hands-AI/OpenHands)** - Platform for AI software development agents that can write code, use terminals, and browse the web.
-- **[Swarm](https://github.com/openai/swarm)** - OpenAI's educational framework for lightweight multi-agent orchestration demonstrating handoff and routine patterns.
-- **[Magentic-One](https://github.com/microsoft/autogen/tree/main/python/packages/autogen-magentic-one)** - Microsoft's generalist multi-agent system for solving complex tasks across web and file-based environments.
-- **[GPT Pilot](https://github.com/Pythagora-io/gpt-pilot)** - Multi-agent development tool that writes entire applications from scratch by guiding the user through the development process.
 - **[Agency Swarm](https://github.com/VRSEN/agency-swarm)** - Framework for creating collaborative swarms of AI agents with distinct roles, enabling agent-to-agent communication.
-- **[LangGraph Platform](https://github.com/langchain-ai/langgraph)** - Deploy and scale multi-agent systems as APIs with built-in state management, streaming, and human-in-the-loop support.
+- **[AgentVerse](https://github.com/OpenBMB/AgentVerse)** - Platform for simulating and deploying multiple AI agents in collaborative or competitive environments.
+- **[AutoGen](https://github.com/microsoft/autogen)** - Microsoft's multi-agent conversation framework enabling complex inter-agent communication patterns.
 - **[Autogen Studio](https://github.com/microsoft/autogen)** - No-code interface for rapidly prototyping multi-agent workflows using Microsoft's AutoGen framework.
+- **[ChatDev](https://github.com/OpenBMB/ChatDev)** - Virtual software company powered by multiple intelligent agents filling different roles like CEO, CTO, programmer, and tester.
+- **[CrewAI](https://github.com/crewAIInc/crewAI)** - Production-ready multi-agent orchestration platform where agents collaborate through role-based task delegation.
+- **[GPT Pilot](https://github.com/Pythagora-io/gpt-pilot)** - Multi-agent development tool that writes entire applications from scratch by guiding the user through the development process.
+- **[LangGraph Platform](https://github.com/langchain-ai/langgraph)** - Deploy and scale multi-agent systems as APIs with built-in state management, streaming, and human-in-the-loop support.
+- **[Magentic-One](https://github.com/microsoft/autogen/tree/main/python/packages/autogen-magentic-one)** - Microsoft's generalist multi-agent system for solving complex tasks across web and file-based environments.
+- **[OpenHands](https://github.com/All-Hands-AI/OpenHands)** - Platform for AI software development agents that can write code, use terminals, and browse the web.
+- **[Orkas](https://github.com/Orkas-AI/Orkas)** - Open-source, local-first desktop AI workforce whose Commander coordinates specialist agents for complex work.
+- **[Swarm](https://github.com/openai/swarm)** - OpenAI's educational framework for lightweight multi-agent orchestration demonstrating handoff and routine patterns.
 
 ## Code Agents
 
