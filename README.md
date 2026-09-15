@@ -170,6 +170,7 @@ Tools for monitoring, evaluating, and debugging AI agent performance.
 - **[Patronus AI](https://www.patronus.ai/)** - AI evaluation and monitoring platform providing automated testing for LLM applications and agents.
 - **[OpenLLMetry](https://github.com/traceloop/openllmetry)** - Open-source observability for LLM applications based on OpenTelemetry, tracking calls across providers.
 - **[Galileo](https://www.rungalileo.io/)** - AI evaluation and observability platform for monitoring and improving LLM and agent application quality.
+- **[Speakeasy](https://www.speakeasy.com/product/ai-control-plane)** - Enterprise AI control plane for observing agent and MCP activity while governing access and policy.
 - **[Parea AI](https://github.com/parea-ai/parea-sdk-py)** - Platform for debugging, testing, and monitoring LLM applications with detailed tracing and evaluation.
 
 ## Recently Added
