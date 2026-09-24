@@ -114,6 +114,7 @@ AI agents focused on information gathering, research, and knowledge synthesis.
 
 AI agents that can autonomously navigate and interact with web browsers.
 
+- **[Agent QA](https://vostride.com/docs/agent-qa)** - Self-improving QA agent that runs natural-language web and mobile tests and adapts to UI changes.
 - **[Browser Use](https://github.com/browser-use/browser-use)** - Python library that enables AI agents to control web browsers with natural language instructions.
 - **[Skyvern](https://github.com/Skyvern-AI/skyvern)** - AI agent that automates browser-based workflows using computer vision and LLMs, no code required.
 - **[Playwright MCP](https://github.com/microsoft/playwright-mcp)** - Microsoft's MCP server for Playwright enabling AI agents to interact with web pages through structured automation.
