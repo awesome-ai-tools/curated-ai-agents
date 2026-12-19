@@ -138,6 +138,7 @@ AI agents and platforms for automating workflows and business processes.
 - **[Bardeen](https://www.bardeen.ai/)** - AI-powered browser automation tool that automates repetitive tasks across web applications.
 - **[Tray.ai](https://tray.ai/)** - Enterprise automation platform with AI capabilities for building intelligent business workflows.
 - **[Composio](https://github.com/ComposioHQ/composio)** - Open-source tooling platform that equips AI agents with 250+ tools and integrations for production use.
+- **[Momentum AI Managed Agents](https://agents.needmomentum.com)** - Managed 24/7 AI operators for lead response, qualification, booking, CRM sync, and operational workflows with human approval gates.
 
 ## Agent SDKs & Libraries
 
