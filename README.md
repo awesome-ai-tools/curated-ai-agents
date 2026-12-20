@@ -109,6 +109,7 @@ AI agents focused on information gathering, research, and knowledge synthesis.
 - **[Consensus](https://consensus.app/)** - AI-powered academic search engine that extracts and synthesizes findings directly from scientific research papers.
 - **[Scite AI](https://scite.ai/)** - AI platform that helps researchers discover and evaluate scientific articles using smart citations.
 - **[OpenScholar](https://github.com/AkariAsai/OpenScholar)** - Open-source retrieval-augmented language model for synthesizing scientific literature with citation support.
+- **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Browser Agents
 
