@@ -135,6 +135,7 @@ AI agents and platforms for automating workflows and business processes.
 - **[Dust](https://github.com/dust-tt/dust)** - Platform for building and deploying large language model apps with customizable AI assistants.
 - **[Relevance AI](https://relevanceai.com/)** - Platform for building AI agents and tools that automate business tasks without code.
 - **[Lindy AI](https://www.lindy.ai/)** - AI assistant platform for creating autonomous agents that handle tasks like scheduling, research, and email.
+- **[Autotouch AI](https://www.autotouch.ai/)** - AI-first B2B sales engagement platform with Research Tables, 5-provider verified email/mobile enrichment, multichannel email/LinkedIn/parallel dialer sequences with human-in-the-loop approval before outreach goes out, 2-way Attio & HubSpot sync, and Connected Apps MCP.
 - **[Bardeen](https://www.bardeen.ai/)** - AI-powered browser automation tool that automates repetitive tasks across web applications.
 - **[Tray.ai](https://tray.ai/)** - Enterprise automation platform with AI capabilities for building intelligent business workflows.
 - **[Composio](https://github.com/ComposioHQ/composio)** - Open-source tooling platform that equips AI agents with 250+ tools and integrations for production use.
