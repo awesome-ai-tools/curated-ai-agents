@@ -128,6 +128,7 @@ AI agents that can autonomously navigate and interact with web browsers.
 
 AI agents and platforms for automating workflows and business processes.
 
+- **[Sofia](https://www.sofia-post.com/en/ai-agents)** - Prepares and schedules social posts from WhatsApp photos for connected business accounts.
 - **[Zapier AI Actions](https://zapier.com/ai)** - AI-powered automation platform connecting 7000+ apps with natural language workflow creation.
 - **[n8n AI Agents](https://github.com/n8n-io/n8n)** - Open-source workflow automation tool with AI agent nodes for building intelligent process automations.
 - **[Make (Integromat)](https://www.make.com/)** - Visual automation platform with AI capabilities for connecting apps and building automated workflows.
