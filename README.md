@@ -164,6 +164,7 @@ Tools for monitoring, evaluating, and debugging AI agent performance.
 - **[Langfuse](https://github.com/langfuse/langfuse)** - Open-source LLM engineering platform for observability, analytics, prompt management, and evaluation.
 - **[Arize Phoenix](https://github.com/Arize-ai/phoenix)** - Open-source tool for tracing and evaluating AI agents with ML and LLM observability capabilities.
 - **[Braintrust](https://github.com/braintrustdata/braintrust-sdk)** - Enterprise-grade platform for evaluating, monitoring, and improving AI applications and agent workflows.
+- **[NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi)** - Group recorded n8n agent steps into a mission manifest and compare the observations across repeated runs.
 - **[Weights & Biases](https://github.com/wandb/wandb)** - ML experiment tracking platform with LLM monitoring tools for evaluating agent performance.
 - **[Helicone](https://github.com/Helicone/helicone)** - Open-source observability platform for monitoring LLM applications with logging, caching, and rate limiting.
 - **[AgentOps](https://github.com/AgentOps-AI/agentops)** - Python SDK for agent monitoring, LLM cost tracking, benchmarking, and replay analytics.
